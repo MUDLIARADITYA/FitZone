@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — FITZONE</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F8F1E8',
+        'light-beige': '#EBD9C5',
+        'soft-ivory': '#FFFCF7',
+        'warm-border': '#E5D5C5',
+        'burnt-orange': '#D9682F',
+        'burnt-orange-hover': '#C2571F',
+        'burnt-orange-tint': '#FFEDE7',
+        'terracotta': '#B95B38',
+        'terracotta-tint': '#FFEDE8',
+        'chocolate-brown': '#563323',
+        'chocolate-deep': '#301406',
+        'muted-brown': '#785B49',
+        'surface-warm-tint': '#F7F0E7',
+        'white': '#FFFFFF',
+        'success': '#20A477',
+        'success-tint': '#BDFFDD',
+        'success-ink': '#003826',
+        'error': '#D9534F',
+        'error-tint': '#FFEDEB',
+        'error-ink': '#68000B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['38px', { lineHeight: '46px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700;800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-cream text-chocolate-brown font-body antialiased selection:bg-burnt-orange-tint selection:text-chocolate-deep">
+  <div class="min-h-[1024px] flex flex-col justify-between px-4 py-8 md:px-6" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Minimal Auth Header -->
+    <header class="max-w-md w-full mx-auto flex items-center justify-between">
+      <a href="../home/FitZoneHome.html" class="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-burnt-orange rounded-sm">
+        <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-burnt-orange text-chocolate-deep">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">fitness_center</span>
+        </span>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-chocolate-brown tracking-tight leading-none">FITZONE</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-muted-brown tracking-wide">FITNESS CLUB</span>
+        </div>
+      </a>
+      <a href="../home/FitZoneHome.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-muted-brown hover:text-chocolate-brown transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span>Back to Home</span>
+      </a>
+    </header>
+
+    <!-- Centered Login Card -->
+    <main class="max-w-md w-full mx-auto my-8">
+      <section class="rounded-xl border border-warm-border bg-soft-ivory p-6 sm:p-8 shadow-sm flex flex-col gap-6">
+        <div class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-chocolate-brown uppercase tracking-wider">Member Sign In</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-chocolate-brown">
+            Welcome Back
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-brown">
+            Log in to manage your FitZone membership, view payment receipts, and check renewal dates.
+          </p>
+        </div>
+
+        <!-- Login Feedback -->
+        <div id="login-error" role="alert" class="hidden rounded-md border border-error bg-error-tint p-3.5 flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-[18px] text-error-ink" aria-hidden="true">error</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-error-ink">Please enter a valid email address and password.</span>
+        </div>
+
+        <div id="login-success" role="status" class="hidden rounded-md border border-success bg-success-tint p-3.5 flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-[18px] text-success-ink" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-success-ink">Signed in! Opening your FitZone dashboard.</span>
+        </div>
+
+        <form id="login-form" novalidate class="flex flex-col gap-4">
+          <!-- Email Address -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-chocolate-brown">Email Address</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3.5 text-[18px] text-muted-brown pointer-events-none" aria-hidden="true">mail</span>
+              <input id="login-email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com" class="w-full rounded-md border border-warm-border bg-warm-cream pl-10 pr-4 py-2.5 text-body-md text-chocolate-brown placeholder:text-muted-brown focus:border-burnt-orange focus:outline-none focus:ring-2 focus:ring-burnt-orange/20">
+            </div>
+          </label>
+
+          <!-- Password -->
+          <div class="flex flex-col gap-1.5">
+            <label for="login-password" data-design-text-token="label-md" class="font-label text-label-md text-chocolate-brown">Password</label>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3.5 text-[18px] text-muted-brown pointer-events-none" aria-hidden="true">lock</span>
+              <input id="login-password" type="password" required autocomplete="current-password" placeholder="Enter your password" class="w-full rounded-md border border-warm-border bg-warm-cream pl-10 pr-11 py-2.5 text-body-md text-chocolate-brown placeholder:text-muted-brown focus:border-burnt-orange focus:outline-none focus:ring-2 focus:ring-burnt-orange/20">
+              <button type="button" id="toggle-login-password" aria-label="Show password" class="absolute right-2.5 inline-flex h-8 w-8 items-center justify-center rounded-sm text-muted-brown hover:text-chocolate-brown focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-burnt-orange">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Remember Me & Forgot Password -->
+          <div class="flex items-center justify-between gap-3 pt-1">
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input type="checkbox" class="h-4 w-4 rounded-sm border-warm-border bg-warm-cream text-burnt-orange focus:ring-burnt-orange">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-brown">Remember Me</span>
+            </label>
+            <a href="#forgot-password" data-design-text-token="label-md" class="font-label text-label-md text-chocolate-brown underline hover:text-terracotta">
+              Forgot Password?
+            </a>
+          </div>
+
+          <!-- Login Button -->
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-md bg-burnt-orange px-6 py-3.5 text-chocolate-deep shadow-sm transition-colors duration-state-change ease-state-change hover:bg-burnt-orange-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-burnt-orange">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Login</span>
+          </button>
+        </form>
+
+        <div class="pt-4 border-t border-warm-border text-center">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-brown">
+            New to FitZone?
+            <a href="../register/FitZoneRegister.html" class="font-label text-chocolate-brown underline hover:text-terracotta ml-1">Create Account</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="max-w-md w-full mx-auto text-center">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-brown">
+        © 2026 FITZONE Fitness Club · Transform Your Body. Transform Your Life.
+      </p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('toggle-login-password');
+      var passInput = document.getElementById('login-password');
+      if (toggle && passInput) {
+        toggle.addEventListener('click', function () {
+          var isPassword = passInput.type === 'password';
+          passInput.type = isPassword ? 'text' : 'password';
+          var icon = toggle.querySelector('.material-symbols-outlined');
+          if (icon) icon.textContent = isPassword ? 'visibility_off' : 'visibility';
+          toggle.setAttribute('aria-label', isPassword ? 'Hide password' : 'Show password');
+        });
+      }
+
+      var form = document.getElementById('login-form');
+      var errBox = document.getElementById('login-error');
+      var okBox = document.getElementById('login-success');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var email = document.getElementById('login-email').value.trim();
+          var pass = passInput.value;
+          var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && pass.length >= 6;
+          errBox.classList.toggle('hidden', valid);
+          okBox.classList.toggle('hidden', !valid);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
