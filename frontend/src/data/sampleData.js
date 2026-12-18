@@ -77,7 +77,7 @@ export const FACILITIES = [
     description:
       'Calibrated Olympic barbells, squat cages, and shock-absorbing lifting platforms for safe compound lifts.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDb-9guva3eno1Ug4dDQbhfPGxRwUW5PRqprySP6tz-7Pb6cBCaMPX3Xv6e912ttKksL1CdtOwYArhdEmydfbW1QbFagN1Q6pUJzMzxLuowTHF4xzRv_glvRoj_ixcBYNgGE79xN63JUJqqnSoIWKwAHQ5M4eL1coVnAYL0t7QKrbDr3gb_fOvrNbnE1uWH0MZcjE8i-WRE_prXPtGbkRvtMhBXN7kIR2JyPbAl813V8B5B5uujh6mz5ueV',
+      'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80',
     alt: 'Strength Training zone with Olympic power racks',
   },
   {
@@ -85,7 +85,7 @@ export const FACILITIES = [
     description:
       'Curved non-motorized treadmills, concept rowers, and studio spin bikes overlooking sunlit windows.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCi-nKvdPThlWzOFF_jODM8xipynL67VnIyY5bw9PXfgIPToMB9S-d4SsJK9xp2sVFN0KfkLVz3pTjDNTJsZY7JhUEc8IV3jx_sbfVzkNtJg7n4UTUL0vfk0KzATbsLvxRbCtv6SHXF1rIqAexC4sUAh0-wZI4mCpChNrw3OH3mMcIH-n2O0nqw1PYasF5KUw2FoVlrLz14D9zXBsS9YV2atfLpN4bCWXl4myQLFifqSAfo39acsbTPbA',
+      'https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=900&q=80',
     alt: 'Cardio Training studio with treadmills and rowers',
   },
   {
@@ -93,7 +93,7 @@ export const FACILITIES = [
     description:
       'Complete urethane dumbbell runs from 2 kg to 50 kg, adjustable benches, and EZ-curl stations.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrD-Oe3BkNQr1gjMjJRTi9PHv9vVrvwIT8jb4mJ36bHDwpgMFFXDqwRTVOkdE9pC0b4igi0mkFnhyMs4baIciIrJ_JTMSex6oqv7cZ3PxPWeCT3cas2iBAcfpUfmMO_PG7b7uCYZ6JVnwXn0h99fCja5wGWblbwGTQ1q8XWuEwOV_abq54vV2TPq3Kj_p-9yzLb8h7x1FEoUb_FfgD6MwOq1BO1lSJ6HROcdIwJ5f0jqrfdgkmp7bK40SA',
+      'https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80',
     alt: 'Weight Training area with full dumbbell racks',
   },
   {
@@ -101,7 +101,7 @@ export const FACILITIES = [
     description:
       '25-meter indoor turf lane with push sleds, kettlebells, battle ropes, and plyometric boxes.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCXylrQHgqOInXO_Yw0Eu8WZFM2FmWGkL4A5vVzB0FZVJN5q2RjI491o6GfqjMFvgB4-yOMSnea4bm3ltzQQp2euLFG2noX8UmKM-zY35OfqJOiDBbFhYGc_dhlTs0iUdjds9RgDm4g60KRKE7oH0joHFrUEkIo3o3GLLezKj27nH3SETcCUTtBOaecPh6-qYSI-SyzULh72hjHwB4-bLpN8wRqX_KFcfA0wLGqi9dbS-8lspCpnQTVRMo9Gg',
+      'https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=900&q=80',
     alt: 'Functional Training turf track with sleds and plyo boxes',
   },
   {
@@ -109,7 +109,7 @@ export const FACILITIES = [
     description:
       'Dedicated coaching bays for one-on-one form checks, mobility work, and tailored programming.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC3tIs1Ah-P5Jb6xqcLNUVp3bXvskA4HIGQaNiU5kwAEFhRXYL6RDmYugsLkO-A5rvLpgan3WPMR4BYJW9W2kBfoFjCa3W85luQ2uP8gss9C76_GBK5ftU7mBtFXfnvFbYDPV1jt_LqH-WqMm5miX9DSmszzlATqauhEExsUGGraIBg-zoy9m_Vo37oj-yU79yzB9JLXPmOwoToobphxTtRaeTgcGrhcd8dRgPb2yHgHBO90PC201UO-SOi',
+      'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=900&q=80',
     alt: 'Personal Training one-on-one coaching session',
   },
   {
@@ -117,7 +117,7 @@ export const FACILITIES = [
     description:
       'Biomechanically tuned selectorized machines, dual-pulley cable towers, and digital rep tracking.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrASqh5DzxL6cxBq-PC7XXIZgpCxnPiouwWu_TZtHbuJTzoQe6Bl2kRrzpBglvKWGB2A7kyTdkreAd2XO04eP7LMeOxaRKKsB1XOYYgdP9XXjuaN5f_d13qRr6ubF_YWIaLskXrUwjKrvMd1W5No-GQukEOyAo97LfHm0pU-YpcuCGVflCXkUbADWgz_RHX09QEEk7qlXBseFW80q5OU-lfQjuUJDid55Ee8thz7-tq4kpDJ2ZVb5HYJQKc6',
+      'https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=900&q=80',
     alt: 'Modern biomechanically tuned cable and plate-loaded machines',
   },
 ];
@@ -129,7 +129,7 @@ export const TRAINERS = [
     specialty: 'Strength & Powerlifting Coach',
     bio: 'Specializes in barbell mechanics, progressive overload programming, and injury-resilient strength building.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAzsQELWbpyP2_pnbq66yusQItqZ5EcWGyJI_6x4QWrhxXvPeKIHbOmSzRZDH2gFzyPjt7rsuuYW8eNjv6x_3pztcV1xeQsplo9DbwGRVqTI6lwGehx1D9MopogIbjb6dJ_Yd_jXVmSOsQLJ3r7_Staj-QYpReJwSN4HHUCyt05lkB99WIMiMJyg554ZU7M0RFNpx5El2f5sj-cJDEixm9dN8so2q8moTYFxT3bNgjAfBxDNK3zkA',
+      'https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=800&q=80',
     alt: 'Portrait of Coach Arjun Nair, Strength and Conditioning Specialist',
   },
   {
@@ -138,7 +138,7 @@ export const TRAINERS = [
     specialty: 'Functional Training & Mobility',
     bio: 'Focuses on athletic conditioning, kettlebell flow, core stability, and sustainable fat-loss coaching.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBX5h9StTGGi9mQaMubUTj9gc37-Ci0m48B8jFSmMcbcuMcxDxdeLaUtDNAx8mW5R-llBm9CVzWDvhKQoW1sPHEw3orc0GIPGa40a1PhK04VjwfodyVrrkOyl7Hi7pL7VPnMMH9RN8OhqY2JluTJWay0gJuz5guUacrV5yPlDGg_u8iZARE_cUzoTFXuL9zh_2u9WzRUqeP72H6wVXomYdySbICYghzx_nZNfTbDhLiNjMS_aWnjw',
+      'https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=80',
     alt: 'Portrait of Coach Meera Kulkarni, Functional Training and Mobility Coach',
   },
   {
@@ -147,7 +147,7 @@ export const TRAINERS = [
     specialty: 'Hypertrophy & Nutrition',
     bio: 'Guides members through body recomposition, practical Indian meal planning, and long-term habit coaching.',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC5AMAlaf9DmVrwN9QxSrmcGJl05n6ASx9laMrFncq3r4YtJfdVolRU_qrLl7wceONeW62FNAYenVwH2i4idYyZge5UNSH3I-HfH5p_93Ja4l9OpuYoPBa06orPSi1b-2u4dB_DQK1oYjq6ZQ2f4AS5xxtSjDFr1VWmGLQ2x4L0FTkEvyhAEJalmYmh8yW8upYnNxP1k5ZMkX-Iz1ETbkWyWqoUV9BlZM8EJpHO8aYPyQTzpnfmkQ',
+      'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=80',
     alt: 'Portrait of Coach Rohan Deshmukh, Hypertrophy and Nutrition Coach',
   },
 ];
@@ -159,7 +159,7 @@ export const TESTIMONIALS = [
     name: 'Ananya Verma',
     plan: 'Half-Yearly Member',
     avatar:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAyV1-4HNyDhjz-NIMXI81FACqRwlDWDt7h03hXzjSjc2PbxMYel9u2YBUWzONG4YznrxYdmpkyc-ySu22ixfelJ71U2Mggx7nsidfcHz7fZjA1txVdU1gGKczfeUWkpGNaDUfQj9_dA1ibYZ6OmE2hVuvC0JDgbkaLFNSsmAK0_kjRbQlaehnfOKhfqpbsgymYF41H0osGLT2QwjzDSiDcSg7NyBb9h66iBIPfv85Zgdexewb-',
+      'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80',
   },
   {
     quote:
@@ -167,7 +167,7 @@ export const TESTIMONIALS = [
     name: 'Vikram Iyer',
     plan: 'Annual Member',
     avatar:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDZp4Ykjd8eVSRvvDEehtvHmCx5i217n7vqUoy9m9blZgCT88qHaMTz11UUZEOtIWtBMrWhEMQEN8WAl4D41Vz_sOxDbzyaJHm91UQhKPUDS0cbgkUZc9sK_7_dOr9_Ik8nOLrYV5Lgqs69CvQ1rAZwWyY6fGIR0dnsMyClgyhHOv4IhLZFK1ZwcFf4-uk9XFtI0-44ahsq__2qZ5jHPvCg5GbvG6e22yAtqHKeELHtArqM8uLPSw',
+      'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80',
   },
   {
     quote:
@@ -175,7 +175,7 @@ export const TESTIMONIALS = [
     name: 'Priya Menon',
     plan: 'Annual Member',
     avatar:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCYg1gQ_EtDK5mitxT7DFzDcPGhjyALCPhZ3tnKEvmv_phcpYzLHNEMYHpkzsF4pWGpOZX768CgzTFcmALfCcN2QIPJ1x63_HrXH4wgkrr9msRQJQXxVzZOHTxKlxLrUdsAAheZ4j3T6KCVMOafMM37eqTfotF2vjEBxhAOYRYF5jWP1tvW1xhEY44cxm5Fzt5v38lelHYbp-8unH42MrCfzz8Zxps1W4qLSwApGFwbP_jdSG5C',
+      'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
   },
 ];
 

@@ -115,7 +115,7 @@ function HomePage() {
 
           <div className="media-frame">
             <img
-              src="https://lh3.googleusercontent.com/aida/ALJJyrAGnoa1fPHiRAgkW3VNiaSFBjsdm36cLnfixp9_tX_RZO4HtEQlqe0NOhNo3xgfi27GsiyP7ZWP1KMoAUjH0AQqH9tLbyAuD1A3GhTGhB3Asa_UmIFnNIYZShYpHu2TvhHuTu8D-7dwm8mestEPptS0hD3hu1B61UQKUx_1TkD0t4dZV1xKVnUsxcsZJwSgnHbTIcpxv2WJwY6sscQC-X_b4a7CMh5fEjqlRX5yuIgtXTI"
+              src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80"
               alt="Sunlit FitZone strength studio with Olympic lifting racks and natural oak accents"
               className="hero-img"
             />
@@ -128,7 +128,7 @@ function HomePage() {
         <div className="container about-grid">
           <div className="media-frame">
             <img
-              src="https://lh3.googleusercontent.com/aida/ALJJyrBDvT3LZaZECwdE24yjE4-01Sf-cnptRfObdt-7xZYmUY5MyxgD1CWIpaOR0RN1XnMNfPSJQFkacm4MGi30lvILJFS9Oxo48TcXGm4428jsCsDAeAOtgHp47R-BJEbEzSyPdgPSB5woLbbLg1K0-J2t3zfIc8Ylj4AlUIGdlgE-72Z2B-aqWwG59C5mBSY4tKXw0g3eAk7qGu49Iao6UaHWGOmsUo6W8InWASqKyYXHlSZc"
+              src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1000&q=80"
               alt="FitZone members warming up in a bright, warm-toned training studio"
               className="about-img"
             />
